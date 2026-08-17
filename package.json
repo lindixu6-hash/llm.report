@@ -2,10 +2,15 @@
   "name": "llm-report",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=18.17 <21"
+  },
   "scripts": {
     "dev": "next dev -p 3001",
     "build": "next build",
     "start": "next start",
+    "verify:recovery": "node scripts/verify-public-recovery.mjs",
     "lint": "next lint",
     "format": "prettier \"**/*.{css,js,json,jsx,ts,tsx}\"",
     "format:write": "prettier --write \"**/*.{css,js,json,jsx,ts,tsx}\"",
